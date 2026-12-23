@@ -413,13 +413,13 @@ This directory contains JSON Schema definitions for all core data types in the A
 
 <span class=gu>### Validation in Go</span>
 
-```go
-import "github.com/xeipuuv/gojsonschema"
+<span class=sb>```go</span>
+<span class=kn>import</span><span class=w> </span><span class=s>"github.com/xeipuuv/gojsonschema"</span>
 
-schemaLoader := gojsonschema.NewReferenceLoader("file:///path/to/tool.schema.json")
-documentLoader := gojsonschema.NewGoLoader(myTool)
+<span class=nx>schemaLoader</span><span class=w> </span><span class=o>:=</span><span class=w> </span><span class=nx>gojsonschema</span><span class=p>.</span><span class=nx>NewReferenceLoader</span><span class=p>(</span><span class=s>"file:///path/to/tool.schema.json"</span><span class=p>)</span>
+<span class=nx>documentLoader</span><span class=w> </span><span class=o>:=</span><span class=w> </span><span class=nx>gojsonschema</span><span class=p>.</span><span class=nx>NewGoLoader</span><span class=p>(</span><span class=nx>myTool</span><span class=p>)</span>
 
-result, err := gojsonschema.Validate(schemaLoader, documentLoader)
+<span class=nx>result</span><span class=p>,</span><span class=w> </span><span class=nx>err</span><span class=w> </span><span class=o>:=</span><span class=w> </span><span class=nx>gojsonschema</span><span class=p>.</span><span class=nx>Validate</span><span class=p>(</span><span class=nx>schemaLoader</span><span class=p>,</span><span class=w> </span><span class=nx>documentLoader</span><span class=p>)</span>
 </code></pre></div> <h3 id=validation-in-typescript>Validation in TypeScript<a class=headerlink href=#validation-in-typescript title="Permanent link">&para;</a></h3> <div class=highlight><pre><span></span><code><span class=k>import</span><span class=w> </span><span class=nx>Ajv</span><span class=w> </span><span class=kr>from</span><span class=w> </span><span class=s2>"ajv"</span><span class=p>;</span>
 <span class=k>import</span><span class=w> </span><span class=nx>toolSchema</span><span class=w> </span><span class=kr>from</span><span class=w> </span><span class=s2>"./tool.schema.json"</span><span class=p>;</span>
 

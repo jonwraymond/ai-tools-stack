@@ -289,9 +289,9 @@ Reusable GitHub Actions workflows for ApertureStack consolidated repositories.
 
 Copy the needed workflow files to <span class=sb>`.github/workflows/`</span> in each repository:
 
-```bash
-<span class=gh># From repository root</span>
-cp /path/to/workflow-templates/*.yml .github/workflows/
+<span class=sb>```bash</span>
+<span class=c1># From repository root</span>
+cp<span class=w> </span>/path/to/workflow-templates/*.yml<span class=w> </span>.github/workflows/
 </code></pre></div> <h2 id=workflows>Workflows<a class=headerlink href=#workflows title="Permanent link">&para;</a></h2> <table> <thead> <tr> <th>Workflow</th> <th>Triggers</th> <th>Purpose</th> </tr> </thead> <tbody> <tr> <td><code>ci.yml</code></td> <td>push, PR</td> <td>Build, test, coverage</td> </tr> <tr> <td><code>lint-security.yml</code></td> <td>push, PR</td> <td>golangci-lint, gosec, govulncheck</td> </tr> <tr> <td><code>commitlint.yml</code></td> <td>push, PR</td> <td>Conventional commits</td> </tr> <tr> <td><code>release-please.yml</code></td> <td>push to main</td> <td>Automated releases</td> </tr> <tr> <td><code>dependency-review.yml</code></td> <td>PR (go.mod)</td> <td>License + vulnerability check</td> </tr> </tbody> </table> <h2 id=required-secrets>Required Secrets<a class=headerlink href=#required-secrets title="Permanent link">&para;</a></h2> <table> <thead> <tr> <th>Secret</th> <th>Scope</th> <th>Purpose</th> </tr> </thead> <tbody> <tr> <td><code>CODECOV_TOKEN</code></td> <td>Org</td> <td>Coverage upload</td> </tr> <tr> <td><code>GH_TOKEN</code></td> <td>Org</td> <td>Private repo access</td> </tr> </tbody> </table> <h2 id=customization>Customization<a class=headerlink href=#customization title="Permanent link">&para;</a></h2> <p>Each workflow includes comments for customization points: - Go version matrix - Test tags - Lint configuration - Security exclusions <div class=highlight><pre><span></span><code>---
 
 ## Verification Checklist

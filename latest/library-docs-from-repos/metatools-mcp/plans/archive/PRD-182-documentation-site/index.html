@@ -72,45 +72,45 @@ Build, discover, and execute AI agent tools with a unified ecosystem.
 
 <span class=gu>## Architecture</span>
 
-```mermaid
-graph TB
-    subgraph "Application Layer"
-        metatools-mcp["metatools-mcp"]
-    end
+<span class=sb>```mermaid</span>
+<span class=s>graph TB</span>
+<span class=s>    subgraph "Application Layer"</span>
+<span class=s>        metatools-mcp["metatools-mcp"]</span>
+<span class=s>    end</span>
 
-    subgraph "Protocol Layer"
-        toolprotocol["toolprotocol"]
-    end
+<span class=s>    subgraph "Protocol Layer"</span>
+<span class=s>        toolprotocol["toolprotocol"]</span>
+<span class=s>    end</span>
 
-    subgraph "Operations Layer"
-        toolops["toolops"]
-    end
+<span class=s>    subgraph "Operations Layer"</span>
+<span class=s>        toolops["toolops"]</span>
+<span class=s>    end</span>
 
-    subgraph "Composition Layer"
-        toolcompose["toolcompose"]
-    end
+<span class=s>    subgraph "Composition Layer"</span>
+<span class=s>        toolcompose["toolcompose"]</span>
+<span class=s>    end</span>
 
-    subgraph "Execution Layer"
-        toolexec["toolexec"]
-    end
+<span class=s>    subgraph "Execution Layer"</span>
+<span class=s>        toolexec["toolexec"]</span>
+<span class=s>    end</span>
 
-    subgraph "Discovery Layer"
-        tooldiscovery["tooldiscovery"]
-    end
+<span class=s>    subgraph "Discovery Layer"</span>
+<span class=s>        tooldiscovery["tooldiscovery"]</span>
+<span class=s>    end</span>
 
-    subgraph "Foundation Layer"
-        toolfoundation["toolfoundation"]
-    end
+<span class=s>    subgraph "Foundation Layer"</span>
+<span class=s>        toolfoundation["toolfoundation"]</span>
+<span class=s>    end</span>
 
-    metatools-mcp --&gt; toolprotocol
-    metatools-mcp --&gt; toolops
-    metatools-mcp --&gt; toolcompose
-    toolprotocol --&gt; toolfoundation
-    toolops --&gt; toolfoundation
-    toolcompose --&gt; toolexec
-    toolcompose --&gt; tooldiscovery
-    toolexec --&gt; toolfoundation
-    tooldiscovery --&gt; toolfoundation
+<span class=s>    metatools-mcp --&gt; toolprotocol</span>
+<span class=s>    metatools-mcp --&gt; toolops</span>
+<span class=s>    metatools-mcp --&gt; toolcompose</span>
+<span class=s>    toolprotocol --&gt; toolfoundation</span>
+<span class=s>    toolops --&gt; toolfoundation</span>
+<span class=s>    toolcompose --&gt; toolexec</span>
+<span class=s>    toolcompose --&gt; tooldiscovery</span>
+<span class=s>    toolexec --&gt; toolfoundation</span>
+<span class=s>    tooldiscovery --&gt; toolfoundation</span>
 </code></pre></div> <h2 id=repositories>Repositories<a class=headerlink href=#repositories title="Permanent link">&para;</a></h2> <table> <thead> <tr> <th>Layer</th> <th>Repository</th> <th>Packages</th> </tr> </thead> <tbody> <tr> <td>Foundation</td> <td>toolfoundation</td> <td>model, adapter, version</td> </tr> <tr> <td>Discovery</td> <td>tooldiscovery</td> <td>index, search, semantic, docs</td> </tr> <tr> <td>Execution</td> <td>toolexec</td> <td>run, runtime, code, backend</td> </tr> <tr> <td>Composition</td> <td>toolcompose</td> <td>set, skill</td> </tr> <tr> <td>Operations</td> <td>toolops</td> <td>observe, cache, auth, resilience, health</td> </tr> <tr> <td>Protocol</td> <td>toolprotocol</td> <td>transport, wire, discover, content, task, stream, session, elicit, resource, prompt</td> </tr> </tbody> </table> <h2 id=quick-start>Quick Start<a class=headerlink href=#quick-start title="Permanent link">&para;</a></h2> <p><div class=highlight><pre><span></span><code><span class=c1># Install metatools-mcp</span>
 go<span class=w> </span>install<span class=w> </span>github.com/jonwraymond/metatools-mcp/cmd/metatools@latest
 
